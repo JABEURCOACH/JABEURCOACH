@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Houssem Eddine Jabeur 👋
 
-<!--
-**JABEURCOACH/JABEURCOACH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack JavaScript / TypeScript Developer** based in Sousse, Tunisia (CET).
+I build web platforms with **Node.js, Express, Angular, MongoDB and MySQL**, from requirements to deployment and maintenance.
 
-Here are some ideas to get you started:
+🟢 **Open to work:** full-time roles, remote or on-site.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+- **Back end:** Node.js, Express, REST APIs, server setup
+- **Front end:** Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap
+- **Databases:** MongoDB, MySQL, SQL
+- **Other:** Python (IoT scripts), Git, GitHub, Agile / Scrum, Jira
+
+## Selected work
+
+- **Marsa Propre:** real-time tracking platform for waste-collection trucks for the Municipality of La Marsa, covering 113,000+ residents and reaching 5,000+ users.
+- **BOSS:** management platform for IT companies (projects, tasks, HR, team performance) for a Germany-based client, delivered remotely.
+- **Fitness AI:** server setup and web platform for an AI fitness solution, with a recommendation system and chatbot integration.
+- **POS Express:** point-of-sale app for Tunisian shops, plus POS Express Café for cafés and restaurants.
+
+Most of this work is private client code. Public samples: [RestAPI-NodeJS](https://github.com/JABEURCOACH/RestAPI-NodeJS) and [TrendTVShow](https://github.com/JABEURCOACH/TrendTVShow).
+
+## Also
+
+- 5 years as an IT trainer, 500+ learners in web development
+- Master's in Multimedia Engineering, Data Science (ISIMS Sfax)
+- Arabic, French, English
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/jabeur-houssem) · jabeurcoach@gmail.com
